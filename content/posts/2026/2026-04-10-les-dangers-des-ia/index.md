@@ -214,6 +214,7 @@ twitter_card:          "summary_large_image"
     -   Elles ajoutent leurs erreurs à celles des humains et les réinjectent dans les corpus existants.
         Autrement dit, elles mangent en boucle leur caca et le nôtre.
     -   Elles augmentent massivement la quantité de contenus médiocres ou erronés en circulation.[^39]
+        _Merriam-Webster — “Slop”, Word of the Year 2025_[^84]
 
 25. **Elles assèchent les sources dont elles dépendent elles-mêmes**
     -   Elles détournent les internautes des sites d’information, des plateformes et des médias spécialisés en leur fournissant des réponses directes grâce à des UX “zéro clic”[^41].
@@ -509,3 +510,5 @@ twitter_card:          "summary_large_image"
 [^82]: [YouTube — Cyrus North — Ces IA se sont sacrifiées les unes pour les autres. Sont-elles conscientes ?](https://www.youtube.com/watch?v=ueiVvqsFZ3k)
 
 [^83]: [YouTube — Nisha Toma — Artcraft is everything wrong with vibecoded software](https://www.youtube.com/watch?v=EWv4r-y8o3M)
+
+[^84]: [Merriam-Webster — “Slop”, Word of the Year 2025](https://www.merriam-webster.com/wordplay/word-of-the-year)
