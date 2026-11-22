@@ -105,6 +105,8 @@ twitter_card:          "summary_large_image"
     -   Si seuls les experts sont sollicités, alors les novices ne peuvent plus acquérir l’expérience nécessaire pour être experts.
     -   Elles donnent du travail qualifié à des employés dont ce n’est pas la qualification.
     -   _YouTube — Micode — La fabrique à idiots_[^9]
+    -   Elles génèrent des résultats qui ne peuvent plus être gérés par des humains mais que par d’autres IA.
+        _YouTube — Nisha Toma — Artcraft is everything wrong with vibecoded software_[^83]
 
 12. **Elles enferment les utilisateurs dans leur écosystème**
     -   Les assistants personnels accumulent au fil des échanges des informations, des préférences et du contexte qui leur permettent de mieux répondre aux besoins de leurs utilisateurs.
@@ -505,3 +507,5 @@ twitter_card:          "summary_large_image"
 [^81]: [YouTube — cocadmin — Comment ChatGPT à HACKÉ sans faire exprès ?](https://www.youtube.com/watch?v=V6QoHjpODsI)
 
 [^82]: [YouTube — Cyrus North — Ces IA se sont sacrifiées les unes pour les autres. Sont-elles conscientes ?](https://www.youtube.com/watch?v=ueiVvqsFZ3k)
+
+[^83]: [YouTube — Nisha Toma — Artcraft is everything wrong with vibecoded software](https://www.youtube.com/watch?v=EWv4r-y8o3M)
