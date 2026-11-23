@@ -1,5 +1,5 @@
 ---
-title:         "Combien faut-il de lacs Léman pour faire tenir la population mondiale de 2026 serrée côte à côte ?"
+title:         "Combien de fois la superficie du lac Léman faudrait-il pour réunir toute la population mondiale en 2026 ?"
 lastmod:       2026-09-04T23:26:00+02:00
 date:          2026-05-22T00:00:00+02:00
 categories:    [Société]
@@ -9,15 +9,21 @@ draft:         false
 
 {{< comment >}}
 
+    ## DÉSACTIVE CERTAINES NOTIFICATIONS MarkdownLint
+
+    -   MD046 - Code block style
+        <https://github.com/DavidAnson/markdownlint/blob/v0.41.1/doc/md046.md>
+        <!-- markdownlint-disable MD046 -->
+
     ## STYLES
 
     -   Cet article utilise sa propre feuille de style CSS, `style.css`, qui surcharge les styles par défaut.
 
 {{< /comment >}}
 
-> Réponse : Il faut **2.8 lacs Léman** pour une densité de 5 personnes / m².
+## Quelle superficie pour une foule serrée ?
 
-## Calcul
+> Réponse : Il faut **2.8 lacs Léman** pour une densité de 5 personnes / m².
 
 ```python
 # %%
