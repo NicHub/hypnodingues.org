@@ -201,6 +201,7 @@ twitter_card:          "summary_large_image"
     -   Leurs fournisseurs pourraient communiquer ou exploiter les informations confiées par leurs utilisateurs à des fins de renseignement, soit dans le cadre de services proposés à des tiers, soit en réponse à de futures obligations légales. Ces informations pourraient intéresser, par exemple, les autorités fiscales ou les assurances. Dans le prolongement de dispositifs intrusifs tels que l’OSCPT en Suisse ou le _CLOUD Act_ aux États-Unis, on pourrait imaginer que des États imposent un jour aux fournisseurs d’IA de divulguer certaines informations sur leurs utilisateurs.
     -   _YouTube — Fransosiche — Comment retrouver n’importe qui sur Internet ? (Sensibilisation OSINT)_[^70]
     -   _YouTube — Micode — Comment retrouver n’importe qui sur Internet ?_[^71]
+    -   _YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude_[^85]
 
 23. **Elles sont hackées**
     -   Requêtes DAN (Do Anything Now).
@@ -269,6 +270,7 @@ twitter_card:          "summary_large_image"
 
 32. **Elles présentent des enjeux éthiques nombreux**
     -   _Wikipédia — Éthique de l’intelligence artificielle_[^38]
+    -   _YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude_[^85]
 
 33. **Elles changent notre rapport à la réalité**
     -   Leurs réalisations numériques sont considérées aussi réelles que des réalisations physiques.[^49]
@@ -512,3 +514,5 @@ twitter_card:          "summary_large_image"
 [^83]: [YouTube — Nisha Toma — Artcraft is everything wrong with vibecoded software](https://www.youtube.com/watch?v=EWv4r-y8o3M)
 
 [^84]: [Merriam-Webster — “Slop”, Word of the Year 2025](https://www.merriam-webster.com/wordplay/word-of-the-year)
+
+[^85]: [YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude](https://www.youtube.com/watch?v=eDKeL_ZXWJk)
