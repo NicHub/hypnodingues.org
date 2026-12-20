@@ -1,6 +1,6 @@
 ---
 title:                 "Les dangers des IA"
-lastmod:               2026-09-29T09:34:38+02:00
+lastmod:               2026-12-20T15:07:05+01:00
 date:                  2026-04-10T11:12:00+02:00
 categories:            [IA]
 author:                Nico
@@ -80,6 +80,7 @@ twitter_card:          "summary_large_image"
 
 7. **Elles exploitent des œuvres sur lesquelles elles n’ont pas de droits**[^22]
     -   Leurs fournisseurs contournent le problème en stipulant dans leurs conditions générales que ce n’est pas leur responsabilité de respecter les droits d’auteur, mais celle de l’utilisateur final.
+    -   _YouTube — Soleda — La plus belle hypocrisie d’internet_[^86]
     -   Sujet connexe : _L’échelle Dalia_[^37]
     -   Voir aussi : _PressReader — Le Temps — 10 aout 2026 — Le marquage obligatoire de l’IA, et comment il fonctionne_[^51]
     -   _YouTube — France Inter — OpenAI résout l’équation de Navier-Stokes — Nos vies numériques, Stéphane Jourdain_[^73]
@@ -516,3 +517,5 @@ twitter_card:          "summary_large_image"
 [^84]: [Merriam-Webster — “Slop”, Word of the Year 2025](https://www.merriam-webster.com/wordplay/word-of-the-year)
 
 [^85]: [YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude](https://www.youtube.com/watch?v=eDKeL_ZXWJk)
+
+[^86]: [YouTube — Soleda — La plus belle hypocrisie d’internet](https://www.youtube.com/watch?v=17Bv1WGs9-g)
