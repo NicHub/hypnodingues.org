@@ -302,7 +302,7 @@ twitter_card:          "summary_large_image"
     -   Elles pourraient ensuite devenir autosuffisantes en assurant les ressources, la maintenance et les infrastructures nécessaires à leur fonctionnement.
     -   Ces seuils ne supposent pas nécessairement une intelligence supérieure à celle des humains, mais pourraient rendre leur interruption ou leur contrôle beaucoup plus difficiles.[^49]
 
-<img src="./images/calvin-and-hobbes-leave-math-to-the-machines-halo.webp" alt="Calvin and Hobbes: Leave Math to the Machines" style="width: 50%;">
+<img src="./images/la-marche-du-progres-2026-inversee-v4.webp" alt="La marche du progrès inversée" style="width: 80%; margin: 6em auto;">
 
 ## À lire aussi
 
