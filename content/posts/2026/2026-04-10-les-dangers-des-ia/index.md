@@ -302,7 +302,13 @@ twitter_card:          "summary_large_image"
     -   Elles pourraient ensuite devenir autosuffisantes en assurant les ressources, la maintenance et les infrastructures nécessaires à leur fonctionnement.
     -   Ces seuils ne supposent pas nécessairement une intelligence supérieure à celle des humains, mais pourraient rendre leur interruption ou leur contrôle beaucoup plus difficiles.[^49]
 
-<img src="./images/la-marche-du-progres-2026-inversee-v4.webp" alt="La marche du progrès inversée" style="width: 80%; margin: 6em auto;">
+<figure style="width: 80%; margin: 6em auto;"  class="marche-du-progres">
+    <img src="./images/la-marche-du-progres-2026-inversee-v4.webp" alt="La marche du progrès inversée">
+    <figcaption>
+        <em>La marche du progrès, en sens inverse</em><br>
+        Illustration de ChatGPT, inspirée de <a href="https://caglecartoons.com/sku/302452?utm_source=chatgpt.com">Cagle Cartoons</a>
+    </figcaption>
+</figure>
 
 ## À lire aussi
 
