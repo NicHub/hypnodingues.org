@@ -1,6 +1,6 @@
 ---
 title:                 "Les dangers des IA"
-lastmod:               2026-12-20T15:07:05+01:00
+lastmod:               2026-12-22T15:07:05+01:00
 date:                  2026-04-10T11:12:00+02:00
 categories:            [IA]
 author:                Nico
