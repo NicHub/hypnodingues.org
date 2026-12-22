@@ -11,8 +11,8 @@ aliases:
 
 Si Jésus Christ revenait aujourd’hui, ce n’est pas les paralytiques qu’il ferait marcher. Il ferait marcher ceux qui courent.
 
-<https://youtu.be/MzvF3OVWgZM?t=514>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MzvF3OVWgZM?start=514" title="Serge Marquis — On est foutus, on pense trop" loading="lazy" allowfullscreen></iframe>
 
-- soutien
-- entraide
-- reconnaissance mutuelle
+-   soutien
+-   entraide
+-   reconnaissance mutuelle
