@@ -53,7 +53,7 @@ twitter_card:          "summary_large_image"
 1. **Elles n’offrent aucune garantie d’accès à leurs services**
     -   L’accès à leurs services est révocable unilatéralement et subitement par leurs fournisseurs ou leur régulateur.
     -   Le 13 juin 2026, Washington a ordonné à Anthropic de couper l’accès à ses modèles de pointe – Mythos et Fable – à toute personne de nationalité étrangère. Y compris ses propres employés. Du jour au lendemain, des centaines de millions d’utilisateurs ont perdu un outil de travail, sans avoir pris part à aucun débat. « Ressortissant étranger » est devenu une catégorie de conformité pour accéder à une machine à penser.
-        _PressReader — Le Temps — Est-ce le bruit des bottes ou celui de l’éveil que nous entendons ?_[^25]
+        _PressReader — Le Temps — 19 juin 2026 — Est-ce le bruit des bottes ou celui de l’éveil que nous entendons ?_[^25]
     -   _YouTube — Yuval Noah Harari — The threat of AI imperialism_[^80]
 
 2. **Elles peuvent changer de propriétaire**
@@ -122,7 +122,7 @@ twitter_card:          "summary_large_image"
         > _— Karim Lakhani, Harvard Business School Professor_
     -   _RTS — L’IA résout un problème sur lequel butaient les mathématiciens depuis 80 ans_[^19]
     -   Elon Musk, Sam Altman et quelques autres ont même proposé d’instaurer un revenu universel.
-       _PressReader — Le Temps — Saura-t-on rappeler à l’IA qu’elle nous est redevable ?_[^24]
+       _PressReader — Le Temps — 20 juin 2026 — Saura-t-on rappeler à l’IA qu’elle nous est redevable ?_[^24]
     -   _YouTube — Monsieur Phi — Pourquoi les mathématiciens s’inquiètent de l’avenir de leur discipline_[^20]
     -   _YouTube — France Inter — OpenAI résout l’équation de Navier-Stokes — Nos vies numériques, Stéphane Jourdain_[^73]
     -   _YouTube — EEVblog 1776 — Get paid $175/hr to eliminate your own PCB Design job!_[^75]
@@ -173,7 +173,7 @@ twitter_card:          "summary_large_image"
     -   Pourtant les fournisseurs d’IA ne reportent qu’une fraction de leurs couts sur les tarifs de leurs abonnements.
         Ce sont donc les informations partagées par les utilisateurs qui sont monétisées.
     -   Les fournisseurs peuvent aussi chercher à faire acheter leurs technologies par les États, y compris lorsque les bénéfices promis ne sont pas démontrés.[^39]
-    -   _Le Temps — « On sort de l’ère du repas gratuit »_[^27]
+    -   _Le Temps — « 23 juin 2026 — On sort de l’ère du repas gratuit »_[^27]
 
 20. **Elles orientent les choix**
     -   Les utilisateurs perdent en partie ou en totalité la possibilité de faire leurs propres choix dans leur vie numérique.
@@ -181,11 +181,13 @@ twitter_card:          "summary_large_image"
     -   Elles sont sycophantes[^69][^55][^5][^62].
     -   _Le biais cognitif que tout le monde a (sans le savoir)_[^4]
     -   Elles donnent l’illusion d’être compris (thérapie psychiatrique au rabais).<!-- Ça pourrait être une catégorie de danger de premier niveau, pas une sous-catégorie. -->
+    -   _PressReader — Le Temps — 22 déc. 2026 — “Je préfère que les patients nous appellent directement, sans filtre d’une IA”_[^88]
 
 21. **Elles déstabilisent le tissu social**
     -   Anthropomorphisme : le risque à terme est que les humains préfèrent parler à des IA plutôt qu’à leurs semblables.
     -   _YouTube — Philippe Meirieu — Ne parlez PLUS à l’IA comme à un humain (Meirieu alerte)_[^6]
-    -   _PressReader — Le Temps — L’intelligence artificielle crée l’illusion de s’occuper de nous_[^7]
+    -   _PressReader — Le Temps — 24 avr. 2026 — L’intelligence artificielle crée l’illusion de s’occuper de nous_[^7]
+    -   _PressReader — Le Temps — 22 déc. 2026 — “Je préfère que les patients nous appellent directement, sans filtre d’une IA”_[^88]
 
 22. **Elles sont intrusives**[^29][^30][^33]
     -   Elles sont utilisées à des fins de surveillance sans possibilité d’opposition (sans possibilité d’exprimer le non-consentement, la désapprobation).[^44][^45]
@@ -249,12 +251,13 @@ twitter_card:          "summary_large_image"
 29. **Elles uniformisent le langage**
     -   Les IA produisent une langue homogène. En privilégiant les usages majoritaires, elles effacent les particularités linguistiques.
         -   _YouTube — France Culture — Arnaud Hoedt — Un autre effet des IA génératives : l’uniformisation du langage_[^21]
-    -   _PressReader — Le Temps — L’IA punit les Romands pour leur langage_[^28]
+    -   _PressReader — Le Temps — 18 juin 2026 — L’IA punit les Romands pour leur langage_[^28]
 
 30. **Elles marginalisent les langues à faibles ressources**
     -   Les IA apprennent à partir des langues à hautes ressources, c’est-à-dire de langues qui disposent de grandes quantités de textes, de traductions, de dictionnaires. Les langues moins parlées ou moins documentées sont donc sous-représentées et marginalisées.
         -   _YouTube — France Culture — Arnaud Hoedt — Un autre effet des IA génératives : l’uniformisation du langage_[^21]
     -   Contre-exemple : _MINOR-IA, L’IA au service de la santé mentale en langues minoritaires_[^26]
+    -   _PressReader — Le Temps — 22 déc. 2026 — L’IA crée des fractures linguistiques_[^87]
 
 31. **On ne connait pas de moyen pour déterminer si elles sont conscientes**
     -   _YouTube — Robert Miles AI Safety — The AI Consciousness Question is So Annoying_[^34]
@@ -328,7 +331,7 @@ twitter_card:          "summary_large_image"
 
 [^6]: [YouTube — Philippe Meirieu — Ne parlez PLUS à l’IA comme à un humain](https://www.youtube.com/watch?v=q0afqpj0mtw)
 
-[^7]: [PressReader — Le Temps — L’intelligence artificielle crée l’illusion de s’occuper de nous](https://pressReader.com/article/281831470324422)
+[^7]: [PressReader — Le Temps — 24 avr. 2026 — L’intelligence artificielle crée l’illusion de s’occuper de nous](https://pressReader.com/article/281831470324422)
 
 [^8]: [YouTube — Christophe Pauly — Le mot interdit qui fait dérailler les IA](https://youtu.be/H-807b9W1Us?t=383)
 
@@ -362,19 +365,19 @@ twitter_card:          "summary_large_image"
 
 [^23]: [YouTube — ARTE — Le dessous des images — Le collier IA qui n’a pas que des amis](https://www.youtube.com/watch?v=Nhq5DpgGOd8)
 
-[^24]: [PressReader — Le Temps — Saura-t-on rappeler à l’IA qu’elle nous est redevable ?](https://pressReader.com/article/282080578544056)
+[^24]: [PressReader — Le Temps — 20 juin 2026 — Saura-t-on rappeler à l’IA qu’elle nous est redevable ?](https://pressReader.com/article/282080578544056)
 
-[^25]: [PressReader — Le Temps — Est-ce le bruit des bottes ou celui de l’éveil que nous entendons ?](https://pressReader.com/article/281767045929234)
+[^25]: [PressReader — Le Temps — 19 juin 2026 — Est-ce le bruit des bottes ou celui de l’éveil que nous entendons ?](https://pressReader.com/article/281767045929234)
 
 [^26]: [MINOR-IA — Minorités linguistiques & Intelligence Artificielle — Vers un système avancé d’évaluation de la santé mentale dans les langues minoritaires](https://www.minoria.ca/)
 
-[^27]: [PressReader — Le Temps — On sort de l’ère du repas gratuit](https://pressReader.com/article/281749866067603)
+[^27]: [PressReader — Le Temps — 23 juin 2026 — On sort de l’ère du repas gratuit](https://pressReader.com/article/281749866067603)
 
-[^28]: [PressReader — Le Temps — L’IA punit les Romands pour leur langage](https://pressReader.com/article/281492168019946)
+[^28]: [PressReader — Le Temps — 18 juin 2026 — L’IA punit les Romands pour leur langage](https://pressReader.com/article/281492168019946)
 
-[^29]: [PressReader — Le Temps — Vers une société de la surveillance](https://pressReader.com/article/281500757968948)
+[^29]: [PressReader — Le Temps — 25 juin 2026 — Vers une société de la surveillance](https://pressReader.com/article/281500757968948)
 
-[^30]: [PressReader — Québec Science — Sous surveillance](https://www.pressReader.com/canada/quebec-science/20260701/page/18)
+[^30]: [PressReader — Québec Science — 1 juil. 2026 — Sous surveillance](https://www.pressReader.com/canada/quebec-science/20260701/page/18)
 
 [^31]: [The Shift Project — Intelligence artificielle, données, calculs : quelles infrastructures dans un monde décarboné ?](https://theshiftproject.org/app/uploads/2025/09/Synthese-RF-PIA-1.pdf)
 
@@ -519,3 +522,7 @@ twitter_card:          "summary_large_image"
 [^85]: [YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude](https://www.youtube.com/watch?v=eDKeL_ZXWJk)
 
 [^86]: [YouTube — Soleda — La plus belle hypocrisie d’internet](https://www.youtube.com/watch?v=17Bv1WGs9-g)
+
+[^87]: [PressReader — Le Temps — 22 déc. 2026 — L’IA crée des fractures linguistiques](https://pressreader.com/article/281638197337837)
+
+[^88]: [PressReader — Le Temps — 22 déc. 2026 — “Je préfère que les patients nous appellent directement, sans filtre d’une IA”](https://pressreader.com/article/281612427534061)
