@@ -1,0 +1,13 @@
+.prose td {
+    vertical-align: top;
+}
+
+.prose th:first-child,
+.prose td:first-child {
+    text-align: center;
+}
+
+.prose td > ul,
+.prose td > ul > li {
+    margin-block: 0;
+}
