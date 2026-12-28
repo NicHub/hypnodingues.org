@@ -1,6 +1,6 @@
 ---
 title:         "L’échelle Dalia"
-lastmod:       2026-08-10T20:13:14+02:00
+lastmod:       2026-12-28T23:13:20+01:00
 date:          2026-03-30T09:40:00+02:00
 categories:    [IA]
 author:        Nico
