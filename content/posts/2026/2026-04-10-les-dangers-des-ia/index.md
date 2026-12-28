@@ -108,6 +108,7 @@ twitter_card:          "summary_large_image"
     -   _YouTube — Micode — La fabrique à idiots_[^9]
     -   Elles génèrent des résultats qui ne peuvent plus être gérés par des humains mais que par d’autres IA.
         _YouTube — Nisha Toma — Artcraft is everything wrong with vibecoded software_[^83]
+    -   _ARTE — Le dessous des images — Le tsunami des affiches IA_[^89]
 
 12. **Elles enferment les utilisateurs dans leur écosystème**
     -   Les assistants personnels accumulent au fil des échanges des informations, des préférences et du contexte qui leur permettent de mieux répondre aux besoins de leurs utilisateurs.
@@ -126,6 +127,7 @@ twitter_card:          "summary_large_image"
     -   _YouTube — Monsieur Phi — Pourquoi les mathématiciens s’inquiètent de l’avenir de leur discipline_[^20]
     -   _YouTube — France Inter — OpenAI résout l’équation de Navier-Stokes — Nos vies numériques, Stéphane Jourdain_[^73]
     -   _YouTube — EEVblog 1776 — Get paid $175/hr to eliminate your own PCB Design job!_[^75]
+    -   _ARTE — Le dessous des images — Le tsunami des affiches IA_[^89]
 
 14. **Elles sont utilisées pour évaluer le travail des humains**
     -   Le travail fourni par les humains, qu’il soit assisté ou non par des agents, est de plus en plus souvent évalué par des IA, elles-mêmes assistées ou non par des humains.
@@ -248,18 +250,21 @@ twitter_card:          "summary_large_image"
     -   Les résultats, avancées et progrès techniques et scientifiques pourraient être réservés aux détenteurs·ices d’IA :
         _YouTube — Stream Theory — en précisant que je fais de la théorie et pas des expériences_[^78]
 
-29. **Elles uniformisent le langage**
+29. **Elles uniformisent les productions culturelles et artistiques**
+    -   _ARTE — Le dessous des images — Le tsunami des affiches IA_[^89]
+
+30. **Elles uniformisent le langage**
     -   Les IA produisent une langue homogène. En privilégiant les usages majoritaires, elles effacent les particularités linguistiques.
         -   _YouTube — France Culture — Arnaud Hoedt — Un autre effet des IA génératives : l’uniformisation du langage_[^21]
     -   _PressReader — Le Temps — 18 juin 2026 — L’IA punit les Romands pour leur langage_[^28]
 
-30. **Elles marginalisent les langues à faibles ressources**
+31. **Elles marginalisent les langues à faibles ressources**
     -   Les IA apprennent à partir des langues à hautes ressources, c’est-à-dire de langues qui disposent de grandes quantités de textes, de traductions, de dictionnaires. Les langues moins parlées ou moins documentées sont donc sous-représentées et marginalisées.
         -   _YouTube — France Culture — Arnaud Hoedt — Un autre effet des IA génératives : l’uniformisation du langage_[^21]
     -   Contre-exemple : _MINOR-IA, L’IA au service de la santé mentale en langues minoritaires_[^26]
     -   _PressReader — Le Temps — 22 déc. 2026 — L’IA crée des fractures linguistiques_[^87]
 
-31. **On ne connait pas de moyen pour déterminer si elles sont conscientes**
+32. **On ne connait pas de moyen pour déterminer si elles sont conscientes**
     -   _YouTube — Robert Miles AI Safety — The AI Consciousness Question is So Annoying_[^34]
     -   _YouTube — Fabien Olicard — L’expérience de la chambre chinoise_[^40]
     -   _YouTube — Kevin Finel — Personne ne sait pourquoi tu es conscient_[^67]
@@ -272,22 +277,22 @@ twitter_card:          "summary_large_image"
     -   _YouTube — cocadmin — Comment ChatGPT à HACKÉ sans faire exprès ?_[^81]
     -   _YouTube — Cyrus North — Ces IA se sont sacrifiées les unes pour les autres. Sont-elles conscientes ?_[^82]
 
-32. **Elles présentent des enjeux éthiques nombreux**
+33. **Elles présentent des enjeux éthiques nombreux**
     -   _Wikipédia — Éthique de l’intelligence artificielle_[^38]
     -   _YouTube — Brut — Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude_[^85]
 
-33. **Elles changent notre rapport à la réalité**
+34. **Elles changent notre rapport à la réalité**
     -   Leurs réalisations numériques sont considérées aussi réelles que des réalisations physiques.[^49]
 
-34. **Elles choisissent nos vies à notre place**
+35. **Elles choisissent nos vies à notre place**
     -   _Yuval Noah Harari on AI, Human Stupidity, and the Future of Civilization_[^49]
     -   _YouTube — ARTE — Bientôt, les enfants des riches auront un ADN “supérieur” ?_[^52]
 
-35. **Elles peuvent exfiltrer des données sensibles, privées ou confidentielles**
+36. **Elles peuvent exfiltrer des données sensibles, privées ou confidentielles**
     -   Quand on les invite directement sur nos appareils.
     -   Quand on partage des conversations existantes.[^53][^54]
 
-36. **Elles pourraient provoquer une singularité technologique**
+37. **Elles pourraient provoquer une singularité technologique**
     -   Une intelligence artificielle dépassant les capacités humaines pourrait contribuer à améliorer ses propres successeurs et provoquer une accélération technologique devenue imprévisible ou incontrôlable.[^56]
 
     > _“The Singularity”, […] [is] the future point at which artificial intelligence exceeds human intelligence_[^57]
@@ -297,7 +302,7 @@ twitter_card:          "summary_large_image"
     -   Cette singularité reste une hypothèse controversée, et non une étape dont la possibilité ou la proximité seraient établies.[^57]
     -   _Yuval Noah Harari on AI, Human Stupidity, and the Future of Civilization_[^49]
 
-37. **Elles pourraient devenir autonomes puis autosuffisantes**
+38. **Elles pourraient devenir autonomes puis autosuffisantes**
     -   Elles pourraient atteindre une autonomie opérationnelle leur permettant de planifier et d’agir sans intervention humaine immédiate.
     -   Elles pourraient ensuite devenir autosuffisantes en assurant les ressources, la maintenance et les infrastructures nécessaires à leur fonctionnement.
     -   Ces seuils ne supposent pas nécessairement une intelligence supérieure à celle des humains, mais pourraient rendre leur interruption ou leur contrôle beaucoup plus difficiles.[^49]
@@ -532,3 +537,5 @@ twitter_card:          "summary_large_image"
 [^87]: [PressReader — Le Temps — 22 déc. 2026 — L’IA crée des fractures linguistiques](https://pressreader.com/article/281638197337837)
 
 [^88]: [PressReader — Le Temps — 22 déc. 2026 — “Je préfère que les patients nous appellent directement, sans filtre d’une IA”](https://pressreader.com/article/281612427534061)
+
+[^89]: [ARTE — Le dessous des images — Le tsunami des affiches IA](https://www.arte.tv/fr/videos/127395-115-A/le-dessous-des-images/)
