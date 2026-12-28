@@ -7,22 +7,61 @@ author:        Nico
 draft:         false
 ---
 
+{{< comment >}}
+
+    ## STYLES
+
+    -   Cet article utilise sa propre feuille de style CSS, `style.css`, qui surcharge les styles par défaut.
+
+{{< /comment >}}
+
 > L’échelle DALIA est une matrice open source en constante évolution, conçue pour quantifier et qualifier le degré d’intervention de l’intelligence artificielle dans les processus créatifs.
 >
 > À mesure que l’IA brouille la frontière entre l’action humaine et l’exécution computationnelle, les métriques traditionnelles, comme le pourcentage de pixels ou de mots générés par l’IA, ne suffisent plus. DALIA évalue le processus créatif selon le locus de contrôle, l’idéation, l’exécution et le raffinement.
 
 ## Les six niveaux de l’échelle DALIA
 
-<link rel="stylesheet" href="./style.css">
+**D0 — Manuel**
+:   *100 % humain. L’IA n’est pas du tout utilisée. Le processus créatif se déroule entièrement à la main.*
+    -   **Idée** : Humain
+    -   **Création** : Humain
+    -   **Sélection et finition** : Humain
+    -   **Exemple** : Peindre sur une toile ; rédiger un essai en partant de zéro ; prendre une photo argentique.
 
-| Niveau | Nom de la catégorie                   | Résumé                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| ------ | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| D0     | Manuel (sans IA)                      | 100 % humain. L’IA n’est pas utilisée du tout. Le processus créatif se déroule entièrement à la main.<ul><li>**Idée** : Humain</li><li>**Création** : Humain</li><li>**Sélection et finition** : Humain</li><li>**Exemple** : Peindre sur une toile ; rédiger un essai en partant de zéro ; prendre une photo argentique.</li></ul>                                                                                                                                                                                                                                                                  |
-| D1     | Assisté par des outils                | L’humain agit et décide. L’IA analyse en arrière-plan.<ul><li>**Idée** : Humain</li><li>**Création** : Humain</li><li>**Sélection et finition** : Humain, à l’aide d’outils d’analyse fondés sur l’IA</li><li>**Exemple** : La reconnaissance faciale regroupe des photos dans un album ; un logiciel audio détecte le tempo ou la tonalité ; un analyseur de code signale les erreurs sans réécrire le code.</li></ul>                                                                                                                                                                              |
-| D2     | Augmenté par l’IA                     | L’IA intervient dans la création de petits éléments précis, sans modifier le sens de l’œuvre.<ul><li>**Idée** : Humain, avec un apport limité de l’IA</li><li>**Création** : Principalement humaine : l’IA générative comble de petites lacunes</li><li>**Sélection et finition** : Humain</li><li>**Exemple** : Utiliser le remplissage génératif pour corriger une petite imperfection dans une image ; demander à l’IA de reformuler une phrase maladroite.</li></ul>                                                                                                                             |
-| D3     | Création guidée                       | L’humain et l’IA travaillent ensemble comme partenaires créatifs.<ul><li>**Idée** : Humain, avec des apports créatifs de l’IA</li><li>**Création** : L’IA produit une base que l’humain remanie en profondeur</li><li>**Sélection et finition** : L’humain remanie et assemble les éléments, ce qui change le sens des apports de l’IA</li><li>**Exemple** : Créer une œuvre à partir de contenus générés ; coécrire un récit ligne par ligne avec un agent conversationnel.</li></ul>                                                                                                               |
-| D4     | Généré par l’IA (dirigé par l’humain) | L’humain assure la direction artistique. L’IA réalise le travail de création et de production, tandis que l’humain donne les consignes et évalue les résultats.<ul><li>**Idée** : IA sous direction humaine</li><li>**Création** : L’IA réalise l’essentiel du travail</li><li>**Sélection et finition** : L’humain choisit la meilleure proposition ou apporte de légères retouches</li><li>**Exemple** : Utiliser une image générée telle quelle ; faire rédiger un billet de blogue entier par l’IA et ne changer que quelques mots ; faire du vibe coding sans intervenir sur le code.</li></ul> |
-| D5     | Entièrement autonome                  | 100 % IA. L’humain se contente de lancer ou de configurer un système. L’IA accomplit ensuite la tâche de manière autonome.<ul><li>**Idée** : IA</li><li>**Création** : IA</li><li>**Sélection et finition** : Aucune : le résultat de l’IA est utilisé tel quel</li><li>**Exemple** : Un robot d’actualité rédige et publie automatiquement des brèves sur les réseaux sociaux ; une IA génère en continu de la musique de fond sans intervention humaine.</li></ul>                                                                                                                                 |
+**D1 — Assisté par des outils**
+:   *L’humain agit et décide. L’IA analyse en arrière-plan.*
+    -   **Idée** : Humain
+    -   **Création** : Humain
+    -   **Sélection et finition** : Humain, à l’aide d’outils d’analyse fondés sur l’IA
+    -   **Exemple** : La reconnaissance faciale regroupe des photos dans un album ; un logiciel audio détecte le tempo ou la tonalité ; un analyseur de code signale les erreurs sans réécrire le code.
+
+**D2 — Augmenté par l’IA**
+:   *L’IA intervient dans la création de petits éléments précis, sans modifier le sens de l’œuvre.*
+    -   **Idée** : Humain, avec un apport limité de l’IA
+    -   **Création** : Principalement humaine : l’IA générative comble de petites lacunes
+    -   **Sélection et finition** : Humain
+    -   **Exemple** : Utiliser le remplissage génératif pour corriger une petite imperfection dans une image ; demander à l’IA de reformuler une phrase maladroite.
+
+**D3 — Création guidée**
+:   *L’humain et l’IA travaillent ensemble comme partenaires créatifs.*
+    -   **Idée** : Humain, avec des apports créatifs de l’IA
+    -   **Création** : L’IA produit une base que l’humain remanie en profondeur
+    -   **Sélection et finition** : L’humain remanie et assemble les éléments, ce qui change le sens des apports de l’IA
+    -   **Exemple** : Créer une œuvre à partir de contenus générés ; coécrire un récit ligne par ligne avec un agent conversationnel.
+
+**D4 — Généré par l’IA, dirigé par l’humain**
+:   *L’humain assure la direction artistique. L’IA réalise le travail de création et de production, tandis que l’humain donne les consignes et évalue les résultats.*
+    -   **Idée** : IA sous direction humaine
+    -   **Création** : L’IA réalise l’essentiel du travail
+    -   **Sélection et finition** : L’humain choisit la meilleure proposition ou apporte de légères retouches
+    -   **Exemple** : Utiliser une image générée telle quelle ; faire rédiger un billet de blogue entier par l’IA et ne changer que quelques mots ; faire du vibe coding sans intervenir sur le code.
+
+**D5 — Entièrement autonome**
+:   *100 % IA. L’humain se contente de lancer ou de configurer un système. L’IA accomplit ensuite la tâche de manière autonome.*
+    -   **Idée** : IA
+    -   **Création** : IA
+    -   **Sélection et finition** : Aucune : le résultat de l’IA est utilisé tel quel
+    -   **Exemple** : Un robot d’actualité rédige et publie automatiquement des brèves sur les réseaux sociaux ; une IA génère en continu de la musique de fond sans intervention humaine.
 
 Traduction et adaptation du [tableau de DALIA Scale](https://github.com/DALIAscale/DALIA-scale/blob/main/README.md#the-6-levels-of-dalia), sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

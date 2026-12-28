@@ -108,6 +108,16 @@ function getParentListItemLabel(li) {
     return getTextWithoutFootnoteRefs(li);
 }
 
+function appendListAnchor(container, id, label) {
+    const anchor = document.createElement("a");
+    anchor.className = "list-anchor-link";
+    anchor.href = `#${id}`;
+    anchor.setAttribute("aria-label", `Lien vers ${label}`);
+    anchor.textContent = "#";
+
+    container.append("\u00A0", anchor);
+}
+
 function addParentListAnchors() {
     const parentItems = document.querySelectorAll(".article-body.prose > ol > li");
 
@@ -118,19 +128,29 @@ function addParentListAnchors() {
         const slug = slugify(label);
         li.id = slug || `item-${index + 1}`;
 
-        const anchor = document.createElement("a");
-        anchor.className = "list-anchor-link";
-        anchor.href = `#${li.id}`;
-        anchor.setAttribute("aria-label", `Lien vers ${label}`);
-        anchor.textContent = "#";
-
         const firstParagraph = li.firstElementChild && li.firstElementChild.tagName === "P" ? li.firstElementChild : null;
-        if (firstParagraph) {
-            firstParagraph.append("\u00A0");
-            firstParagraph.appendChild(anchor);
-        } else {
-            li.append("\u00A0");
-            li.appendChild(anchor);
+        appendListAnchor(firstParagraph || li, li.id, label);
+    });
+}
+
+function addDefinitionListAnchors() {
+    const terms = document.querySelectorAll(".article-body.prose > dl > dt");
+
+    terms.forEach((term, index) => {
+        const label = getTextWithoutFootnoteRefs(term);
+        if (!term.id) {
+            const level = label.match(/^D[0-5]\b/);
+            const baseId = slugify(level ? level[0] : label) || `definition-${index + 1}`;
+            let id = baseId;
+            for (let suffix = 2; document.getElementById(id); suffix++) {
+                id = `${baseId}-${suffix}`;
+            }
+            term.id = id;
+        }
+
+        appendListAnchor(term, term.id, label);
+        if (window.location.hash === `#${term.id}`) {
+            term.scrollIntoView();
         }
     });
 }
@@ -172,3 +192,4 @@ document.addEventListener("keydown", (event) => {
 
 decorateExternalLinks();
 addParentListAnchors();
+addDefinitionListAnchors();

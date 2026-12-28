@@ -1,13 +1,33 @@
-.prose td {
-    vertical-align: top;
+.prose dl {
+    margin-top: 2em;
+    margin-bottom: 4em;
 }
 
-.prose th:first-child,
-.prose td:first-child {
+.prose dt:not(:first-of-type)::before {
+    content: "❊";
+    display: block;
+    font-size: 2em;
+    line-height: 1;
+    margin-block-end: 1.5rem;
+    opacity: 0.6;
+}
+
+.prose dt {
+    text-transform: uppercase;
     text-align: center;
 }
 
-.prose td > ul,
-.prose td > ul > li {
+.prose dd > em:first-child {
+    display: block;
+    text-align: center;
+    margin: 1em 10em;
+}
+
+.prose dd > ul {
+    margin-right: 2em
+}
+
+.prose dd > ul,
+.prose dd > ul > li {
     margin-block: 0;
 }
