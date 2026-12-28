@@ -21,42 +21,42 @@ draft:         false
 
 ## Les six niveaux de l’échelle DALIA
 
-**D0 — Manuel**
+**Niveau DALIA D0 — Manuel**
 :   *100 % humain. L’IA n’est pas du tout utilisée. Le processus créatif se déroule entièrement à la main.*
     -   **Idée** : Humain
     -   **Création** : Humain
     -   **Sélection et finition** : Humain
     -   **Exemple** : Peindre sur une toile ; rédiger un essai en partant de zéro ; prendre une photo argentique.
 
-**D1 — Assisté par des outils**
+**Niveau DALIA D1 — Assisté par des outils**
 :   *L’humain agit et décide. L’IA analyse en arrière-plan.*
     -   **Idée** : Humain
     -   **Création** : Humain
     -   **Sélection et finition** : Humain, à l’aide d’outils d’analyse fondés sur l’IA
     -   **Exemple** : La reconnaissance faciale regroupe des photos dans un album ; un logiciel audio détecte le tempo ou la tonalité ; un analyseur de code signale les erreurs sans réécrire le code.
 
-**D2 — Augmenté par l’IA**
+**Niveau DALIA D2 — Augmenté par l’IA**
 :   *L’IA intervient dans la création de petits éléments précis, sans modifier le sens de l’œuvre.*
     -   **Idée** : Humain, avec un apport limité de l’IA
     -   **Création** : Principalement humaine : l’IA générative comble de petites lacunes
     -   **Sélection et finition** : Humain
     -   **Exemple** : Utiliser le remplissage génératif pour corriger une petite imperfection dans une image ; demander à l’IA de reformuler une phrase maladroite.
 
-**D3 — Création guidée**
+**Niveau DALIA D3 — Création guidée**
 :   *L’humain et l’IA travaillent ensemble comme partenaires créatifs.*
     -   **Idée** : Humain, avec des apports créatifs de l’IA
     -   **Création** : L’IA produit une base que l’humain remanie en profondeur
     -   **Sélection et finition** : L’humain remanie et assemble les éléments, ce qui change le sens des apports de l’IA
     -   **Exemple** : Créer une œuvre à partir de contenus générés ; coécrire un récit ligne par ligne avec un agent conversationnel.
 
-**D4 — Généré par l’IA, dirigé par l’humain**
+**Niveau DALIA D4 — Généré par l’IA, dirigé par l’humain**
 :   *L’humain assure la direction artistique. L’IA réalise le travail de création et de production, tandis que l’humain donne les consignes et évalue les résultats.*
     -   **Idée** : IA sous direction humaine
     -   **Création** : L’IA réalise l’essentiel du travail
     -   **Sélection et finition** : L’humain choisit la meilleure proposition ou apporte de légères retouches
     -   **Exemple** : Utiliser une image générée telle quelle ; faire rédiger un billet de blogue entier par l’IA et ne changer que quelques mots ; faire du vibe coding sans intervenir sur le code.
 
-**D5 — Entièrement autonome**
+**Niveau DALIA D5 — Entièrement autonome**
 :   *100 % IA. L’humain se contente de lancer ou de configurer un système. L’IA accomplit ensuite la tâche de manière autonome.*
     -   **Idée** : IA
     -   **Création** : IA
