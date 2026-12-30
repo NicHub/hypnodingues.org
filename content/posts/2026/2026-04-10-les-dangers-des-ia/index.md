@@ -51,7 +51,7 @@ twitter_card:          "summary_large_image"
 ![Calvin and Hobbes: Leave Math to the Machines](./images/calvin-and-hobbes-leave-math-to-the-machines-halo.webp)
 
 1. **Elles n’offrent aucune garantie d’accès à leurs services**
-    -   L’accès à leurs services est révocable unilatéralement et subitement par leurs fournisseurs ou leur régulateur.
+    -   L’accès à leurs services est révocable unilatéralement et subitement par leurs fournisseurs ou leur régulateur (bannissement).
     -   Le 13 juin 2026, Washington a ordonné à Anthropic de couper l’accès à ses modèles de pointe – Mythos et Fable – à toute personne de nationalité étrangère. Y compris ses propres employés. Du jour au lendemain, des centaines de millions d’utilisateurs ont perdu un outil de travail, sans avoir pris part à aucun débat. « Ressortissant étranger » est devenu une catégorie de conformité pour accéder à une machine à penser.
         _PressReader — Le Temps — 19 juin 2026 — Est-ce le bruit des bottes ou celui de l’éveil que nous entendons ?_[^25]
     -   _YouTube — Yuval Noah Harari — The threat of AI imperialism_[^80]
